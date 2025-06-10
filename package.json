@@ -1,0 +1,29 @@
+{
+  "name": "easy-airdrop",
+  "version": "1.0.0",
+  "description": "A comprehensive solution for ERC20 token airdrops",
+  "private": true,
+  "workspaces": [
+    "contracts",
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "install:all": "npm install && npm run install:contracts && npm run install:backend && npm run install:frontend",
+    "install:contracts": "cd contracts && npm install",
+    "install:backend": "cd backend && npm install", 
+    "install:frontend": "cd frontend && npm install",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build:contracts": "cd contracts && npm run compile",
+    "deploy:contracts": "cd contracts && npm run deploy",
+    "start": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "test": "cd contracts && npm test"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": ["airdrop", "erc20", "blockchain", "solidity", "react", "nodejs"],
+  "author": "Easy Airdrop Team",
+  "license": "MIT"
+} 

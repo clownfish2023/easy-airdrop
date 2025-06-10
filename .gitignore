@@ -1,0 +1,14 @@
+node_modules
+frontend/node_modules
+frontend/.next
+frontend/build
+frontend/dist
+frontend/out
+frontend/.env
+backend/.env
+airdrop-api/node_modules
+contracts/node_modules
+contracts/artifacts
+contracts/cache
+contracts/deployments
+contracts/.env
